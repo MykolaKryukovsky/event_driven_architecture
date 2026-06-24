@@ -24,11 +24,32 @@ pgdata/
 
 *.log
 
-media/
-staticfiles/
-
 key.pem
 cert.pem
 mkcert.exe
 cert.crt
 cert.key
+
+# Python кеш та скомпільовані файли
+
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Локальні лог-файли та файли бази даних нашого EventBus/Kafka
+offset_*.txt
+
+# IDE налаштування
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Системні файли операційних систем
+.DS_Store
+Thumbs.db
+
+events.log
+kafka_topic_orders.log
+offset_orders_analytics_team.txt"
